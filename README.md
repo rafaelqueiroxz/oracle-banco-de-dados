@@ -403,7 +403,7 @@ INSERT INTO matricula (numero_matricula, data_matricula, hora_matricula, cpf_alu
 
 ## 🏆 Certificado de Conclusão
 
-![Certificado Oracle BD](certificate.png)
+![Certificado Oracle BD](certificate.pdf)
 
 **Rafael Arão Queiroz** — *Curso Banco de Dados Oracle*  
 18/03/2026 a 24/06/2026 · 32 horas · FATEC Santana de Parnaíba
